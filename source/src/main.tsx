@@ -24,7 +24,7 @@ const html = `
 
 <div class="wrap">
   <section class="steps">
-    <div class="sec-head"><h2>كيف تبدأ</h2><span class="rule"></span></div>
+    <div class="sec-head"><h2>خطوات الحجز</h2><span class="rule"></span></div>
     <div class="flow">
       ${steps.map((s, i) => `<div class="step"><div class="b"><span class="num">${i + 1}</span><h3>${s.t}</h3></div><p>${s.d}</p></div>`).join('')}
     </div>

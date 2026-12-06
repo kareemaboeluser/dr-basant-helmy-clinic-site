@@ -10,7 +10,7 @@
 
 <div class="wrap">
   <section class="steps">
-    <div class="sec-head"><h2>\u0643\u064A\u0641 \u062A\u0628\u062F\u0623</h2><span class="rule"></span></div>
+    <div class="sec-head"><h2>\u062E\u0637\u0648\u0627\u062A \u0627\u0644\u062D\u062C\u0632</h2><span class="rule"></span></div>
     <div class="flow">
       ${s.map((i,a)=>`<div class="step"><div class="b"><span class="num">${a+1}</span><h3>${i.t}</h3></div><p>${i.d}</p></div>`).join("")}
     </div>
