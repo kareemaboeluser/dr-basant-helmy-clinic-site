@@ -1,40 +1,11 @@
-# Dr. Basant Helmy — clinic website (design demo)
+# د. بسنت حلمي — demo build 30
 
-A one-page Arabic (RTL) redesign for **د. بسنت حلمي** (علاج طبيعي وتغذية علاجية), غير محدد, غير محدد.
+Unofficial design proposal built by Instinct as a portfolio piece. Not commissioned, not the clinic's site.
 
-> **Demo, not official.** This page is a design concept. It is not the clinic's website and is not endorsed by the clinic.
-> The page carries `noindex, nofollow` and a `robots.txt` block.
+Arabic RTL, self-hosted fonts, no CDN, no analytics, no third-party images, readable without JavaScript.
 
-## Links
+## Build
+Source in `source/src`. Bundle with esbuild (`main.tsx` + `style.css` + `assets/*.woff2`) into `main.js`, `main.css`, `assets/`.
 
-- Live demo (this repo, GitHub Pages): https://kareemaboeluser.github.io/dr-basant-helmy-clinic-site/
-- Hosted preview it was built from: https://files.instinct.com/vl150ndusltr
-- The current (old) site being redesigned: https://drbasantfizyo.wixsite.com/dr-basant-helmy
-
-## Stack
-
-Static site, no build step at runtime.
-
-```
-.
-├── index.html          # loader + page config
-├── main.js             # the compiled page (React, bundled)
-├── main.css            # all styles, fonts referenced from ./assets
-├── assets/             # fonts, images used by the page
-├── source/             # the original project source (App.tsx, style.css, photos, fonts)
-├── robots.txt
-└── .nojekyll           # tells GitHub Pages to serve files as-is
-```
-
-## Editing
-
-- The page markup is compiled into `main.js`; the readable source is `source/src/App.tsx` and `source/src/style.css`.
-  Rebuild the File project from that source to change the layout, then replace `main.js`/`main.css`/`assets` here.
-- Text, prices and hours live in `source/src/App.tsx`.
-
-## Before this goes anywhere near the clinic
-
-1. Confirm prices, opening hours and address with the clinic.
-2. Replace any generated images with real photography if the clinic has it.
-3. Get the clinic's approval before using their name, credentials or reviews on a public page.
-4. Only then consider removing the `noindex` meta tag and the `robots.txt` block.
+## Facts
+Name, title, the three services with their English names, the three booking steps, the phone number and the email are from the clinic's own Wix site. The clinic publishes no address and no fixed hours, so the page states that rather than inventing either.
