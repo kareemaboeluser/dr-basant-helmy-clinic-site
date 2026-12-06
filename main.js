@@ -18,7 +18,7 @@
 
   <section class="svc">
     <div class="sec-head"><h2>\u0627\u0644\u062E\u062F\u0645\u0627\u062A</h2><span class="rule"></span></div>
-    ${s.map(([i,a,e],t)=>`<div class="svc-row"><span class="big">${String(t+1).padStart(2,"0")}</span><div><h3>${i}</h3><p>${a}<span class="en">${e}</span></p></div></div>`).join("")}
+    ${s.map(([i,a,t],e)=>`<div class="svc-row"><span class="big">${String(e+1).padStart(2,"0")}</span><div><h3>${i}</h3><p>${a}<span class="en">${t}</span></p></div></div>`).join("")}
   </section>
 </div>
 
